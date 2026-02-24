@@ -1,4 +1,4 @@
-Flask-SocketIO-Chat
+Flask-WTF-LeChat
 ===================
 
 Une application de chat simple qui démontre comment structurer une application utilisant Flask-SocketIO.
