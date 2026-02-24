@@ -1,8 +1,9 @@
 Flask-SocketIO-Chat
 ===================
 
-A simple chat application that demonstrates how to structure a Flask-SocketIO application.
+Une application de chat simple qui démontre comment structurer une application utilisant Flask-SocketIO.
 
-To run this application install the requirements in a virtual environment, run `python chat.py` and visit `http://localhost:5000` on one or more browser tabs.
+Pour exécuter cette application, installez les dépendances dans un environnement virtuel, lancez python chat.py, puis ouvrez http://localhost:5000 dans un ou plusieurs onglets de votre navigateur.
 
     $ python chat.py
+
